@@ -1,70 +1,35 @@
-Hi 👋 My name is Bennison J
-===========================
+# Hi, I'm Bennison 👋
 
-AI & Backend Engineer
--------------------------
+**AI & Backend Engineer** in Tamil Nadu, India. I build backend systems and the AI features that run on them: APIs, retrieval, and agentic workflows.
 
-I'm a dedicated software engineer with 5 years of experience 🧑‍💻 in building scalable, high-performance backend systems. I'm passionate about solving real-world problems 🛠️ and continuously exploring new technologies 🚀 to stay ahead in the ever-evolving tech landscape.
+[Portfolio](https://bennison.in/) · [LinkedIn](https://www.linkedin.com/in/bennisondevadoss) · [Medium](https://medium.com/@bennisondevadoss) · [Stack Overflow](https://stackoverflow.com/users/18029617) · [Email](mailto:bennisondevadoss@gmail.com)
 
-My core strengths include backend development and system architecture, with hands-on experience in UNIX/Linux 🐧, JavaScript, Node.js, SQL, and Python 🐍. I specialize in developing production-ready APIs using FastAPI/NestJS ⚙️ and deploying applications on Google Cloud Platform (GCP) ☁️ following best practices in scalability and reliability.
+- 💼 AI Engineer at Cholamandalam, with 5 years of experience in software
+- 🧠 Currently learning React, data structures & algorithms, and LLM agent workflows
+- 🤝 Open to collaborating on web apps, AI/ML tools, and open source
+- ⌨️ I live in Neovim, and even built a plugin to control it by voice
 
-I'm also deeply interested in modern AI tooling 🧠 and work with frameworks like LlamaIndex, LangChain, and LangGraph to build intelligent, agent-driven systems 🤖 that extend beyond traditional workflows.
+## Featured projects
 
-In addition to my engineering work, I'm an active tech blogger ✍️, where I share insights, write about backend systems, AI tooling, and development workflows. I'm passionate about knowledge sharing and connecting with others in the tech community 🤝.
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**dictate.nvim**](https://github.com/BennisonDevadoss/dictate.nvim) | Control Neovim and dictate text by voice, with speech recognition running offline on your Mac | Lua, Python, Whisper |
+| [**langgraph-scheduler-agent**](https://github.com/BennisonDevadoss/langgraph-scheduler-agent) | Answers questions from a knowledge base and schedules Google Meet calls in conversation | LangGraph, FastAPI, RAG |
+| [**fastapi-boilerplate**](https://github.com/BennisonDevadoss/fastapi-boilerplate) | Backend starter with auth, roles, migrations, background jobs, and tests already in place | FastAPI, PostgreSQL, Celery, Redis |
 
-Let's connect, collaborate, and create a meaningful impact through technology! 💡
+More of my work, including projects that aren't on GitHub, is at [bennison.in](https://bennison.in/).
 
-* 🌍  I'm based in Tamil Nadu, India
-* 🖥️  See my portfolio at [bennison.in](https://bennison.in/)
-* ✉️  You can contact me at [bennisondevadoss@gmail.com](mailto:bennisondevadoss@gmail.com)
-* 🧠  I'm learning React, Data Structures & Algorithms, and LLM Agent Workflows
-* 🤝  I'm open to collaborating on Web Applications, AI/ML Tools, Generative AI Projects, and Open Source Contributions.
-* ⚡  I love working with Vim — because who needs a mouse when your fingers are faster than your thoughts? 😎⌨️
+## Tech I work with
 
-<a href="https://www.github.com/BennisonDevadoss" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/BennisonDevadoss?logo=github&style=for-the-badge&color=0891b2&labelColor=ffffff" /></a>
+| | |
+| :-- | :-- |
+| **Languages** | Python, TypeScript, JavaScript, SQL |
+| **Backend** | FastAPI, NestJS, Node.js, Express |
+| **AI** | LangGraph, LangChain, LlamaIndex |
+| **Data** | PostgreSQL, MySQL, ChromaDB, PGVector, Qdrant |
+| **Infrastructure** | Docker, Linux, Nginx, Google Cloud |
 
-### Skills
-
-<table border="0" cellspacing="0" cellpadding="4"><tr>
-<td style="border:none;padding:4px"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript"/></a></td>
-<td style="border:none;padding:4px"><a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git"/></a></td>
-<td style="border:none;padding:4px"><a href="https://reactjs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React"/></a></td>
-<td style="border:none;padding:4px"><a href="https://nodejs.org/en/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS"/></a></td>
-<td style="border:none;padding:4px"><a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express"/></a></td>
-<td style="border:none;padding:4px"><a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="FastAPI"/></a></td>
-<td style="border:none;padding:4px"><a href="https://docs.nestjs.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nestjs-colored.svg" width="36" height="36" alt="NestJS"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker"/></a></td>
-<td style="border:none;padding:4px"><a href="https://www.linux.org"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux"/></a></td>
-</tr></table>
-
-### Socials
-
-<table border="0" cellspacing="0" cellpadding="4"><tr>
-<td style="border:none;padding:4px"><a href="https://www.github.com/BennisonDevadoss" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg"/><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32"/></picture></a></td>
-<td style="border:none;padding:4px"><a href="https://www.linkedin.com/in/bennisondevadoss" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg"/><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32"/></picture></a></td>
-<td style="border:none;padding:4px"><a href="http://www.medium.com/@bennisondevadoss" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg"/><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32"/></picture></a></td>
-<td style="border:none;padding:4px"><a href="https://www.stackoverflow.com/users/18029617" target="_blank" rel="noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg"/><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32"/></picture></a></td>
-</tr></table>
-
-### My GitHub Stats
-
-<table>
-  <tr>
-    <td>
-      <a href="http://www.github.com/BennisonDevadoss"><img src="https://github-readme-stats.vercel.app/api?username=BennisonDevadoss&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=444e59&icon_color=0891b2&bg_color=ffffff&hide_border=true&show_icons=true" alt="BennisonDevadoss's GitHub stats" /></a>
-    </td>
-    <td>
-      <a href="http://www.github.com/BennisonDevadoss"><img src="https://github-readme-streak-stats.herokuapp.com/?user=BennisonDevadoss&stroke=444e59&background=ffffff&ring=0891b2&fire=0891b2&currStreakNum=444e59&currStreakLabel=0891b2&sideNums=444e59&sideLabels=444e59&dates=444e59&hide_border=true" /></a>
-    </td>
-  </tr>
-</table>
-
-### My Blog posts
+## Latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Is AI Moving Faster Than We Can Control?](https://bennisondevadoss.medium.com/is-ai-moving-faster-than-we-can-control-70c1d2a3377d?source=rss-34793ae5c80d------2)
@@ -73,3 +38,12 @@ src="https://img.shields.io/github/followers/BennisonDevadoss?logo=github&style=
 - [I Never Planned to Use Vim — Now I Can’t Imagine Coding Without It](https://medium.com/yavar/i-never-planned-to-use-vim-now-i-cant-imagine-coding-without-it-0f77a4464493?source=rss-34793ae5c80d------2)
 - [How Google Search Engine Works](https://bennisondevadoss.medium.com/how-google-search-engine-works-5ea8917088d8?source=rss-34793ae5c80d------2)
 <!-- BLOG-POST-LIST:END -->
+
+## GitHub activity
+
+<a href="https://github.com/BennisonDevadoss">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=BennisonDevadoss&background=0d1117&stroke=30363d&ring=22d3ee&fire=22d3ee&currStreakNum=e6edf3&currStreakLabel=22d3ee&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e&hide_border=true" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=BennisonDevadoss&background=ffffff&stroke=d0d7de&ring=0891b2&fire=0891b2&currStreakNum=1f2328&currStreakLabel=0891b2&sideNums=1f2328&sideLabels=1f2328&dates=59636e&hide_border=true" alt="Bennison's GitHub contribution streak" />
+  </picture>
+</a>
